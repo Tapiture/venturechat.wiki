@@ -1,0 +1,1 @@
+[VentureChat Spigot Wiki with Guides](https://www.spigotmc.org/wiki/venturechat-wiki/)
