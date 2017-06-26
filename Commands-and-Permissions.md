@@ -309,4 +309,54 @@
     <td class="tg-yw4l">Opens the chat management gui</td>
     <td class="tg-yw4l">venturechat.gui</td>
   </tr>
+  <tr>
+    <td class="tg-yw4l">venturechatchatinfoothers</td>
+    <td class="tg-yw4l"></td>
+    <td class="tg-yw4l"></td>
+    <td class="tg-yw4l">Allows players to see the chat info of others.</td>
+    <td class="tg-yw4l">venturechat.chatinfo.others</td>
+  </tr>
+  <tr>
+    <td class="tg-yw4l">venturechatcolor</td>
+    <td class="tg-yw4l"></td>
+    <td class="tg-yw4l"></td>
+    <td class="tg-yw4l">Allows players to use color in chat.</td>
+    <td class="tg-yw4l">venturechat.color</td>
+  </tr>
+  <tr>
+    <td class="tg-yw4l">venturechatformat</td>
+    <td class="tg-yw4l"></td>
+    <td class="tg-yw4l"></td>
+    <td class="tg-yw4l">Allows players to use special formatting in chat.</td>
+    <td class="tg-yw4l">venturechat.format</td>
+  </tr>
+  <tr>
+    <td class="tg-yw4l">venturechatclearchatbypass</td>
+    <td class="tg-yw4l"></td>
+    <td class="tg-yw4l"></td>
+    <td class="tg-yw4l">Allows players to bypass clear chat.</td>
+    <td class="tg-yw4l">venturechat.clearchat.bypass</td>
+  </tr>
+  <tr>
+    <td class="tg-yw4l">venturechatnickbypass</td>
+    <td class="tg-yw4l"></td>
+    <td class="tg-yw4l"></td>
+    <td class="tg-yw4l">Allows players to bypass nickname restrictions.</td>
+    <td class="tg-yw4l">venturechat.nick.bypass</td>
+  </tr>
+  <tr>
+    <td class="tg-yw4l">venturechat.nick.others</td>
+    <td class="tg-yw4l"></td>
+    <td class="tg-yw4l"></td>
+    <td class="tg-yw4l">Allows players to alter nicknames of others.</td>
+    <td class="tg-yw4l">venturechat.nick.others</td>
+  </tr>
+  <tr>
+    <td class="tg-yw4l">venturechatcolor</td>
+    <td class="tg-yw4l"></td>
+    <td class="tg-yw4l"></td>
+    <td class="tg-yw4l">Allows players to use color in chat.</td>
+    <td class="tg-yw4l">venturechat.color</td>
+  </tr>
+
 </table>
